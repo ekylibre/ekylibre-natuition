@@ -1,9 +1,5 @@
 module EkylibreNatuition
   class Engine < ::Rails::Engine
-    initializer 'ekylibre-natuition.assets.precompile' do |app|
-      app.config.assets.precompile += %w[integrations/natuition.png]
-    end
-
     initializer 'ekylibre-natuition.i18n' do |app|
       app.config.i18n.load_path += Dir[EkylibreNatuition::Engine.root.join('config', 'locales', '**', '*.yml')]
     end
