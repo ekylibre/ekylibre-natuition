@@ -30,7 +30,7 @@ module Natuition
 
     def error_notification_params(error)
       {
-        message: :error_during_transactions_synchronization.tl,
+        message: :error_during_rides_synchronization.tl,
         level: :error,
         interpolations: {
           message: error
@@ -40,7 +40,7 @@ module Natuition
 
       def success_notification_params
         {
-          message: :cash_transactions_synchronized.tl,
+          message: :natuition_rides_synchronized.tl,
           level: :success,
           interpolations: {}
         }
